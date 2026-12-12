@@ -1,0 +1,9 @@
+{
+  "name": "PulseHR",
+  "short_name": "PulseHR",
+  "start_url": "/#/dashboard",
+  "display": "standalone",
+  "background_color": "#0b0d1a",
+  "theme_color": "#5b5bf7",
+  "icons": [{ "src": "/static/img/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
